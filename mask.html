@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>마스크 효과</title>
+  <link rel="shortcut icon" href="images/free-icon-flower-753305.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/common.css">
+  <style>
+    html, body {font-size: 20px}
+    .mask-wrap {
+      width: 960px;
+      margin: 50px auto;
+    }
+    fieldset {
+      border: 5px solid #ccc;
+      border-radius: 20px;
+      padding: 20px;
+      margin: 50px 0;
+      text-align: center;
+    }
+    fieldset legend {
+      padding: 10px 20px;
+    }
+    .mask-image img {
+      height: 222px;
+      mask-image: url(images/w3logo.png);
+      mask-repeat: no-repeat;
+    }
+
+    .gradient img {
+      mask-image: linear-gradient(black, transparent);
+      /* mask-image: radial-gradient(circle, black, transparent 50%); */
+    }
+
+    .svg-wrap svg {
+      width: 300px;
+      height: 200px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="mask-wrap">
+    <h1>CSS Masking Effect</h1>
+
+    <fieldset class="mask-image">
+      <legend>
+        <h3>image masking</h3>
+      </legend>
+      <div class="img-wrap">
+        <img src="images/subimg01.png" alt="">
+      </div>
+    </fieldset>
+
+    <fieldset class="gradient">
+      <legend>
+        <h3>gradient masking</h3>
+      </legend>
+      <div class="img-wrap">
+        <img src="images/subimg01.png" alt="">
+      </div>
+    </fieldset>
+
+    <fieldset class="svg-wrap">
+      <legend>
+        <h3>svg masking</h3>
+      </legend>
+
+      <div class="img-wrap">
+        <svg>
+          <mask id="svg-mask-1">
+            <circle r="10" cx="10" cy="10" fill="#cccccc"></circle>
+            <circle r="50" cx="50" cy="100" fill="#cccccc"></circle>
+            <circle r="30" cx="150" cy="150" fill="#cccccc"></circle>
+          </mask>
+          <image href="images/subimg01.png" mask="url(#svg-mask-1)"></image>
+        </svg>
+
+        <svg>
+          <mask id="svg-mask-2">
+            <circle r="100" cx="100" cy="100" fill="#cccccc"></circle>
+          </mask>
+          <image href="images/subimg02.png" mask="url(#svg-mask-2)"></image>
+        </svg>
+
+        <svg>
+          <mask id="svg-mask-3">
+            <circle r="100" cx="100" cy="100" fill="#cccccc"></circle>
+          </mask>
+          <image href="images/subimg03.png" mask="url(#svg-mask-3)"></image>
+        </svg>
+
+        <svg>
+          <mask id="svg-mask-4">
+            <circle r="100" cx="100" cy="100" fill="#cccccc"></circle>
+          </mask>
+          <image href="images/subimg04.png" mask="url(#svg-mask-4)"></image>
+        </svg>
+      </div>
+    </fieldset>
+
+  </div>
+</body>
+</html>

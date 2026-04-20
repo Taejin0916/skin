@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이미지 필터효과</title>
+  <link rel="shortcut icon" href="images/free-icon-flower-753305.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/common.css">
+  <style>
+    * {font-size: 20px}
+    .img-wrap {
+      width: 1000px;
+      margin: 50px auto;
+    }
+
+    .img-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 50px;
+    }
+
+    fieldset {
+      width: 300px;
+      /* margin: 10px; */
+      border: 3px solid #ccc;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    legend {
+      margin-left: 10px;
+      padding: 0 10px;
+    }
+    .img-wrap img {
+      display: block;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.5s;
+    }
+    .img-wrap img:hover {
+      filter: none;
+    }
+
+    .blur img {filter: blur(3px);}
+    .brightness img {filter: brightness(0.5);}
+    .contrast img {filter: contrast(0.5);}
+    .drop-shadow img {
+      filter: drop-shadow(3px 5px 7px rgba(0,0,0,0.5));
+      /* box-shadow: 3px 5px 7px rgba(0,0,0,0.5); */
+    }
+    .grayscale img {filter: grayscale();}
+    
+    .hue-rotate img {filter: hue-rotate(60deg);}
+    .invert img {filter: invert();}
+    .opacity img {filter: opacity(0.5);}
+    .saturate img {filter: saturate(1.5);}
+    .sepia img {filter: sepia(0.7);}
+
+    .using img {
+      filter: sepia() blur(1px) brightness(0.5);
+    }
+   
+  </style>
+</head>
+<body>
+  <div class="img-wrap">
+    <fieldset class="blur">
+      <legend>
+        <h3>blur()</h3>
+      </legend>
+      <img src="images/subimg01.png" alt="">
+    </fieldset>
+    
+    <fieldset class="brightness">
+      <legend>
+        <h3>brightness(100%)</h3>
+      </legend>
+      <img src="images/subimg02.png" alt="">
+    </fieldset>
+
+    <fieldset class="contrast">
+      <legend>
+        <h3>contrast(100%)</h3>
+      </legend>
+      <img src="images/subimg03.png" alt="">
+    </fieldset>
+
+    <fieldset class="drop-shadow">
+      <legend>
+        <h3>drop-shadow()</h3>
+      </legend>
+      <img src="images/subimg04.png" alt="">
+    </fieldset>
+
+    <fieldset class="grayscale">
+      <legend>
+        <h3>grayscale(1)</h3>
+      </legend>
+      <img src="images/subimg01.png" alt="">
+    </fieldset>
+
+    <fieldset class="hue-rotate">
+      <legend>
+        <h3>hue-rotate(0deg)</h3>
+      </legend>
+      <img src="images/subimg02.png" alt="">
+    </fieldset>
+
+    <fieldset class="invert">
+      <legend>
+        <h3>invert()</h3>
+      </legend>
+      <img src="images/subimg03.png" alt="">
+    </fieldset>
+
+    <fieldset class="opacity">
+      <legend>
+        <h3>opactiy(1)</h3>
+      </legend>
+      <img src="images/subimg04.png" alt="">
+    </fieldset>
+
+    <fieldset class="saturate">
+      <legend>
+        <h3>saturate(1)</h3>
+      </legend>
+      <img src="images/subimg01.png" alt="">
+    </fieldset>
+
+    <fieldset class="sepia">
+      <legend>
+        <h3>sepia(1)</h3>
+      </legend>
+      <img src="images/subimg02.png" alt="">
+    </fieldset>
+
+    <fieldset class="using">
+      <legend>
+        <h3>using</h3>
+      </legend>
+      <img src="images/subimg02.png" alt="">
+    </fieldset>
+  </div>
+</body>
+</body>
+</html>
